@@ -1,5 +1,12 @@
 # I'ridi
 
+![Screenshot 2024-02-23 11 29 45 AM](https://github.com/JetPackRat/ORIFICE/assets/127227467/68d8ec71-ae23-4f33-a1aa-31e7d720754f)
+
+
+
+
+
+
 **Gender:** Unknown
 
 **Residence:** SURFACE
