@@ -1,4 +1,23 @@
 # Main List
 
+**Second Home**
 
-# Optional Region List
+**Glowfield**
+
+**Tribbethere**
+
+**Hungervine**
+
+**Center**
+
+**Thorns**
+
+**Wakeland**
+
+# Optional Regions 
+
+**Outlook**
+
+**Undisclosed Waste Plant (UWP)**
+
+**Hollow of A Thousand Ashes Abound**
