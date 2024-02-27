@@ -17,6 +17,8 @@
 
 **Pronouns?** Any (User Defined, Wiki: They/Them)
 
+**Ocupication?** None
+
 I'ridi (Pronounced IH-re-dee), also known as player in the in-game files, Is a creature that takes on the appearance of a lean, medium sized feline with beige colored fur, white paws, and long fangs that poke out of their mouth. This is the character the user is playing as.
 
 I'ridi is nomadic, constantly traveling and settling in different locations. They find an empty patch of land to live in temporarily, using the grassy field for farming and growing herbs. 
@@ -42,14 +44,16 @@ I'ridi is nomadic, constantly traveling and settling in different locations. The
 
 
 
-# Pit-Teller I
+# Bane
 
-**Gender:** Unknown
+**Gender:** Female
 
-**Residence:** HOLLYFIELD
+**Residence:** TRIBBETHERE
 
-**Past:** TRIBBETHERE, SECOND HOME
+**Past:** None (TRIBBETHERE)
 
-**Codename:** Merchant
+**Codename:** PatrollingRoorat
 
-**Pronouns?** He/Him
+**Pronouns?** She/Her
+
+**Ocupication?** Karatakan Field-Guard
